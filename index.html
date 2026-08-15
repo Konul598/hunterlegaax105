@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hunter4k FF</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #050505, #151515, #050505);
+            color: white;
+            min-height: 100vh;
+            text-align: center;
+        }
+
+        .home {
+            padding-top: 70px;
+            padding-bottom: 60px;
+        }
+
+        .profile {
+            width: 150px;
+            height: 150px;
+            margin: 0 auto 22px;
+            border-radius: 50%;
+            border: 4px solid #1680ff;
+            box-shadow: 0 0 25px #006eff;
+            object-fit: cover;
+            display: block;
+        }
+
+        h1 {
+            font-size: 44px;
+            margin-bottom: 12px;
+            font-weight: 800;
+        }
+
+        .description {
+            font-size: 17px;
+            color: #cccccc;
+            margin-bottom: 35px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 14px 40px;
+            background: white;
+            color: black;
+            border: none;
+            border-radius: 12px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.25s;
+        }
+
+        .button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px white;
+        }
+
+        .social-section {
+            margin-top: 55px;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: stretch;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .social-card {
+            width: 240px;
+            padding: 28px 20px;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            transition: 0.3s;
+        }
+
+        .social-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 0 25px rgba(0, 110, 255, 0.25);
+        }
+
+        .social-icon {
+            font-size: 45px;
+            margin-bottom: 14px;
+        }
+
+        .social-card h3 {
+            font-size: 21px;
+            margin-bottom: 9px;
+        }
+
+        .social-card p {
+            color: #bbbbbb;
+            font-size: 15px;
+        }
+
+        .tiktok-icon {
+            color: white;
+            text-shadow: 2px 2px #ff0050, -2px -2px #00f2ea;
+        }
+
+        .instagram-icon {
+            color: #ff2a9d;
+        }
+
+        /* REGETİT SƏHİFƏSİ */
+
+        #regetitPage {
+            display: none;
+            padding: 55px 20px;
+            min-height: 100vh;
+        }
+
+        #regetitPage h2 {
+            font-size: 36px;
+            margin-bottom: 35px;
+        }
+
+        .link-box {
+            max-width: 500px;
+            margin: 15px auto;
+        }
+
+        .regetit-row {
+            display: flex;
+            gap: 10px;
+            width: 100%;
+        }
+
+        .regetit-row .link-button {
+            flex: 1;
+        }
+
+        .link-button {
+            display: block;
+            padding: 16px;
+            background: white;
+            color: black;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+            transition: 0.2s;
+        }
+
+        .link-button:hover {
+            transform: scale(1.03);
+            box-shadow: 0 0 18px white;
+        }
+
+        .code-button {
+            padding: 16px 22px;
+            background: #333;
+            color: white;
+            border: 1px solid #555;
+            border-radius: 12px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .code-button:hover {
+            background: #444;
+            transform: scale(1.03);
+        }
+
+        .code-box {
+            display: none;
+            margin-top: 12px;
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 12px;
+            font-size: 17px;
+        }
+
+        .code-number {
+            color: #4da3ff;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .back {
+            margin-top: 30px;
+            background: #222;
+            color: white;
+        }
+
+        @media (max-width: 600px) {
+
+            h1 {
+                font-size: 35px;
+            }
+
+            .description {
+                font-size: 15px;
+                padding: 0 20px;
+            }
+
+            .social-card {
+                width: 90%;
+                max-width: 300px;
+            }
+
+            .regetit-row {
+                flex-direction: column;
+            }
+
+            .code-button {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ƏSAS SƏHİFƏ -->
+
+    <div class="home" id="homePage">
+
+        <img
+            class="profile"
+            src="43122C72-3829-440B-8FC5-7229F49E3799.png"
+            alt="Hunter4k Profil"
+        >
+
+        <h1>Hunter4k FF</h1>
+
+        <p class="description">
+            Hunter4k FF Pulsuz iPhone Regetit götür şellən
+        </p>
+
+        <button class="button" onclick="openRegetit()">
+            Regetitlər
+        </button>
+
+
+        <!-- SOSİAL KARTLAR -->
+
+        <div class="social-section">
+
+            <!-- TIKTOK -->
+
+            <div class="social-card">
+
+                <div class="social-icon tiktok-icon">
+                    <i class="fa-brands fa-tiktok"></i>
+                </div>
+
+                <h3>TikTok</h3>
+
+                <p>@hunterlegaax105</p>
+
+            </div>
+
+
+            <!-- HUNTER4K -->
+
+            <div class="social-card">
+
+                <div class="social-icon">
+                    🔥
+                </div>
+
+                <h3>Hunter4k FF</h3>
+
+                <p>Ən yeni Regetitlər burada!</p>
+
+            </div>
+
+
+            <!-- INSTAGRAM -->
+
+            <div class="social-card">
+
+                <div class="social-icon instagram-icon">
+                    <i class="fa-brands fa-instagram"></i>
+                </div>
+
+                <h3>Instagram</h3>
+
+                <p>@hunterlegaax</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- REGETİTLƏR SƏHİFƏSİ -->
+
+    <div id="regetitPage">
+
+        <h2>Hunter4k Regetit</h2>
+
+
+        <!-- REGETİT 1 -->
+
+        <div class="link-box">
+
+            <div class="regetit-row">
+
+                <a
+                    class="link-button"
+                    href="https://www.icloud.com/shortcuts/136f6305d305489fb4341cdf699cf16e"
+                    target="_blank"
+                >
+                    Regetit 1
+                </a>
+
+                <button
+                    class="code-button"
+                    onclick="showCode1()"
+                >
+                    Kod
+                </button>
+
+            </div>
+
+            <div id="codeBox1" class="code-box">
+                Kod: <span class="code-number">777</span>
+            </div>
+
+        </div>
+
+
+        <!-- REGETİT 2 -->
+
+        <div class="link-box">
+
+            <div class="regetit-row">
+
+                <a
+                    class="link-button"
+                    href="https://www.icloud.com/shortcuts/d5121280b0b64f079cdd3d94a42933f7"
+                    target="_blank"
+                >
+                    Regetit 2
+                </a>
+
+                <button
+                    class="code-button"
+                    onclick="showCode2()"
+                >
+                    Kod
+                </button>
+
+            </div>
+
+            <div id="codeBox2" class="code-box">
+                Kod: <span class="code-number">3131</span>
+            </div>
+
+        </div>
+
+
+        <!-- REGETİT 3 -->
+
+        <div class="link-box">
+
+            <div class="regetit-row">
+
+                <a
+                    class="link-button"
+                    href="https://www.icloud.com/shortcuts/a8ce62bbf00348dd833f8a86fcf36ce4"
+                    target="_blank"
+                >
+                    Regetit 3
+                </a>
+
+                <button
+                    class="code-button"
+                    onclick="showCode3()"
+                >
+                    Kod
+                </button>
+
+            </div>
+
+            <div id="codeBox3" class="code-box">
+                Kod: <span class="code-number">777</span>
+            </div>
+
+        </div>
+
+
+        <!-- REGETİT 4 -->
+
+        <div class="link-box">
+
+            <div class="regetit-row">
+
+                <a
+                    class="link-button"
+                    href="https://www.icloud.com/shortcuts/edfc293480964dfea851b9fc23fed99b"
+                    target="_blank"
+                >
+                    Regetit 4
+                </a>
+
+                <button
+                    class="code-button"
+                    onclick="showCode4()"
+                >
+                    Kod
+                </button>
+
+            </div>
+
+            <div id="codeBox4" class="code-box">
+                Kod: <span class="code-number">3131</span>
+            </div>
+
+        </div>
+
+
+        <!-- REGETİT 5 -->
+
+        <div class="link-box">
+
+            <div class="regetit-row">
+
+                <a
+                    class="link-button"
+                    href="https://www.icloud.com/shortcuts/08d23b134adf4a269143b9996bd0155a"
+                    target="_blank"
+                >
+                    Regetit 5
+                </a>
+
+                <button
+                    class="code-button"
+                    onclick="showCode5()"
+                >
+                    Kod
+                </button>
+
+            </div>
+
+            <div id="codeBox5" class="code-box">
+                Kod: <span class="code-number">316972</span>
+            </div>
+
+        </div>
+
+
+        <!-- GERİ -->
+
+        <button class="button back" onclick="goBack()">
+            Geri
+        </button>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        function openRegetit() {
+            document.getElementById("homePage").style.display = "none";
+            document.getElementById("regetitPage").style.display = "block";
+        }
+
+
+        function goBack() {
+            document.getElementById("regetitPage").style.display = "none";
+            document.getElementById("homePage").style.display = "block";
+        }
+
+
+        function showCode1() {
+
+            const codeBox =
+                document.getElementById("codeBox1");
+
+            if (codeBox.style.display === "block") {
+                codeBox.style.display = "none";
+            } else {
+                codeBox.style.display = "block";
+            }
+        }
+
+
+        function showCode2() {
+
+            const codeBox =
+                document.getElementById("codeBox2");
+
+            if (codeBox.style.display === "block") {
+                codeBox.style.display = "none";
+            } else {
+                codeBox.style.display = "block";
+            }
+        }
+
+
+        function showCode3() {
+
+            const codeBox =
+                document.getElementById("codeBox3");
+
+            if (codeBox.style.display === "block") {
+                codeBox.style.display = "none";
+            } else {
+                codeBox.style.display = "block";
+            }
+        }
+
+
+        function showCode4() {
+
+            const codeBox =
+                document.getElementById("codeBox4");
+
+            if (codeBox.style.display === "block") {
+                codeBox.style.display = "none";
+            } else {
+                codeBox.style.display = "block";
+            }
+        }
+
+
+        function showCode5() {
+
+            const codeBox =
+                document.getElementById("codeBox5");
+
+            if (codeBox.style.display === "block") {
+                codeBox.style.display = "none";
+            } else {
+                codeBox.style.display = "block";
+            }
+        }
+
+    </script>
+
+</body>
+</html>
